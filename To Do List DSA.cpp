@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cstring>
 using namespace std;
 
 struct Task{
@@ -123,7 +124,7 @@ void searchTask(){
        int count=1;
 
     while(temp!=NULL){
-        if(temp->description,search==0){
+        if(strcmp(temp->description,search)==0){
 		   cout<<"Task found at position "<<count<<endl;
             return;
         }
